@@ -1,0 +1,7 @@
+plant/
+splits.csv
+sample_images/
+baseline_cnn.keras
+efficientnet.keras
+resnet50.keras
+vgg16.keras
